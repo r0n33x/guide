@@ -1,0 +1,132 @@
+
+h1{
+     font-weight: bold;
+}
+
+.navbar-rtl {
+  direction: rtl !important;
+}
+
+.navbar-rtl .navbar-brand {
+  margin-right: 0 !important;
+  margin-left: auto !important;
+  order: 2;
+}
+
+.navbar-rtl .navbar-toggler {
+  order: 1;
+  margin-right: auto !important;
+  margin-left: 0 !important;
+}
+
+.navbar-rtl .navbar-collapse {
+  order: 3;
+}
+
+.navbar-rtl .navbar-nav {
+  margin-right: 0 !important;
+  margin-left: auto !important;
+}
+
+.navbar-rtl .navbar-nav .nav-link {
+  padding-right: 0.5rem !important;
+  padding-left: 0.5rem !important;
+}
+
+.navbar-rtl .dropdown-menu {
+  right: 0 !important;
+  left: auto !important;
+  text-align: right;
+}
+
+.navbar-rtl {
+  font-family: 'Cairo', 'Tajawal', 'Almarai', Arial, sans-serif;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-rtl .navbar-nav {
+    align-items: flex-start;
+    width: 100%;
+  }
+  
+  .navbar-rtl .navbar-brand {
+    margin-left: 0 !important;
+  }
+}
+
+
+
+.carous{
+ padding: 40px 0;
+}
+
+.carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        
+.titleh1{
+
+ 	   font-size: 2rem;
+ 	   font-weight: 700;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 10px;
+
+}
+.categories{
+ padding: 60px 0;
+}
+
+
+
+ 	.cat-culture {
+            background: #E74C3C;
+            color: white;
+        }
+        
+        .cat-sports {
+            background: #3498DB;
+            color: white;
+        }
+        
+        .cat-family {
+            background: #2ECC71;
+            color: white;
+        }
+        
+        .cat-education {
+            background: #9B59B6;
+            color: white;
+        }
+        
+        .cat-entertainment {
+                    background: #2ECC74;
+            color: white;
+        }
+        
+        .cat-technology {
+            background: #1ABC9C;
+            color: white;
+        }
+   .category-badge {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 50px;
+            font-weight: 600;
+    
+            border: 2px solid ;
+        }
+        
+        .card-img-top {
+        max-height:309px
+        }
+        
+        
+        a{
+        text-decoration:none;
+        }
+        
+        

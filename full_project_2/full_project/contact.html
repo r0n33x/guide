@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اتصل بنا - دليل الفعاليات</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-rtl">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">دليل الفعاليات</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="event.html">تفاصيل فعالية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="container mt-5 pt-4 mb-5">
+        <h2 class="text-center fw-bold mb-4">تواصل معنا</h2>
+        <div class="row g-4">
+
+            <div class="col-md-7">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-3">أرسل رسالة</h5>
+
+                        <div id="alertContainer"></div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">الاسم الكامل</label>
+                                <input type="text" id="name" class="form-control" placeholder="اكتب اسمك الكامل"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">البريد الإلكتروني</label>
+                                <input type="email" id="email" class="form-control" placeholder="name@example.com"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">الموضوع</label>
+                                <input type="text" id="subject" class="form-control" placeholder="موضوع الرسالة">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label">الرسالة</label>
+                                <textarea id="message" class="form-control" rows="5" placeholder="اكتب رسالتك هنا..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">إرسال</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-3">معلومات التواصل</h6>
+                        <p class="mb-1"><strong>العنوان:</strong> دمشق - مركز المدينة</p>
+                        <p class="mb-1"><strong>الهاتف:</strong> +963 95 875 4965</p>
+                        <p class="mb-1"><strong>البريد:</strong> info@cityevents.sy</p>
+                        <hr>
+                        <p class="mb-0"><strong>تابعنا:</strong>
+                            <a href="#" class="text-primary text-decoration-none mx-1">فيسبوك</a> |
+                            <a href="#" class="text-primary text-decoration-none mx-1">تويتر</a> |
+                            <a href="#" class="text-primary text-decoration-none mx-1">إنستغرام</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-3">موقعنا على الخريطة</h6>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.3316967799243!2d36.298167!3d33.512846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518e72dd300c2cf%3A0x3560e414a4462693!2z2YXYsdmD2LIg2YXZg9iq2YTZiNix2Kkg2YTZhNmF2K_Yp9mG2Kk!5e0!3m2!1sar!2s!4v1730000000000!5m2!1sar!2s"
+                                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <p class="text-muted small mt-2 mb-0">موقع مركز مدينة دمشق عبر Google Maps.</p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white text-center py-3 border-top">
+        <p class="mb-0 small text-muted">© 2025 دليل الفعاليات | تصميم الطلاب omar_245534 / nour_aldin_271490 /
+            mouaffaq_286211 </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const alertContainer = document.getElementById("alertContainer");
+            alertContainer.innerHTML = "";
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (name === "" || email === "" || message === "") {
+                alertContainer.innerHTML = `
+      <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <strong>حدث خطأ!</strong> يرجى ملئ جميع الحقول المطلوبة.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="إغلاق"></button>
+      </div>`;
+                return;
+            }
+
+
+            alertContainer.innerHTML = `
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+      ✅ تم إرسال رسالتك بنجاح! سنعاود التواصل معك قريبًا.
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="إغلاق"></button>
+    </div>`;
+
+
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>
